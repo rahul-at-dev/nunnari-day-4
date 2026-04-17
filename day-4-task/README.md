@@ -1,16 +1,26 @@
-# React + Vite
+1. Frontend–Backend Integration (Update API)  
+* Integrate the Update API with your frontend application  
+* Ensure data is updated from UI → backend → database correctly  
+* Validate the updated data is reflected in your UI  
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+⸻
 
-Currently, two official plugins are available:
+2. Organization Login Implementation  
+* Create a Login API in backend (using JWT as discussed)  
+* Generate token on successful login  
+* Store token in frontend (localStorage)  
+* Use Bearer Token to access protected routes  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+⸻
 
-## React Compiler
+3. Protected Route Testing  
+* Create at least one protected API (e.g., profile/dashboard)  
+* Ensure it is accessible only with a valid token  
+* Test the complete flow using frontend  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+⸻
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+4. End-to-End Flow Validation  
+* Verify the complete flow:  
+Frontend → Backend → Database → Response → UI  
+* Ensure integration is working without errors
